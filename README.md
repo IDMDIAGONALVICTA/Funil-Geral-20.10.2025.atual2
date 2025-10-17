@@ -1,0 +1,1 @@
+# Funil-Geral-20.10.2025.atual2
